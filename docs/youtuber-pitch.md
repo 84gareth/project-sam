@@ -1,6 +1,9 @@
 # Sam's new game: the YouTuber game (name to come)
 
 Sam's second game on his home page. Interview started 2026-12-13.
+**Put away 2026-12-13: Sam changed his mind before the interview. Kept
+in case he comes back to it.**
+
 Nothing is built yet: interview, then a spec, then code (docs/process.md).
 
 ## Sam's idea, in his own words
