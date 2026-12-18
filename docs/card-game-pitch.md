@@ -76,3 +76,21 @@ straight). Re-cut with:
 
 then rename card-R-C.png to familyR-stageC.png (row 6 backwards). The
 card names are hard to read in the photo: ask Sam for each name.
+
+## The 18 Sammy-O's (names from Sam, 2026-12-18)
+
+Numbers are read from the photo by Claude and NOT yet checked by Sam
+("?" = hard to read). The dots on each card, top to bottom, are blue,
+yellow, red, orange; assumed to be Strength, Smarts, Life, Bite in the
+order Sam listed them (to check).
+
+| Family | Stage 1 | Stage 2 | Stage 3 |
+|---|---|---|---|
+| 1 | Sak 25/10/25/100 | Silir 50/20/50/150 | Miersllis 100/90?/100/90? |
+| 2 | Rook 50/10?/100/0? | Woll 55/10/150/10 | Call 100/90?/190/20? |
+| 3 | Fateet 50/10/25/50 | Feeri 100/20/50/55 | Fienn 190/50?/100/100 |
+| 4 | Virri 50/10/25/100 | Rade 100/20/50/150 | Roor 150/50?/100/190? |
+| 5 | Pasr 25/10/25/50 | Oncaptipac 30/20/50/100 | Megps 50/50/100/90 |
+| 6 | Srookd 50/0/25/0? | Ronw 100/10/30/10 | Bllato 150/20/50/20 |
+
+File names: familyN-stageS.png in sammy-os/assets/cards.
