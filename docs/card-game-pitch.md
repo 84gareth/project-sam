@@ -44,6 +44,18 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 - The winner takes the loser's card.
 - Multiplayer: everyone on their own iPad or phone, like The Traitors.
 
+**Draws** (2026-12-18):
+
+> If it's a draw the cards stay in the middle and you pick another card
+> using the same number category, this keeps happening until someone has
+> the higher number and gets them all.
+
+- Same number: both cards stay in the middle. Both players play another
+  card, compared on the SAME stat. Repeat until someone is higher; they
+  win every card in the middle.
+- Still to decide: what happens if a player runs out of cards during a
+  draw.
+
 **2026-12-18, winning and evolving:**
 
 > Win when one person has all the cards.
