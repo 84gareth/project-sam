@@ -57,3 +57,16 @@ were put aside. Nothing is built yet: interview, then a spec, then code
   to 3).
 - Still to ask: are tokens the player's or the card's, and what happens
   to the other two cards of a family when one evolves.
+
+## The card pictures
+
+`sammy-os/assets/cards/familyN-stageS.png` (N = photo row 1-6 from the
+top, S = 1-3), cut from `photo.jpg` beside them by
+`tools/image-fix/cards.gd` (table made see-through, each card turned
+straight). Re-cut with:
+
+    ~/Downloads/Godot.app/Contents/MacOS/Godot --headless --path tools/image-fix \
+        --script res://cards.gd -- "$PWD/sammy-os/assets/cards/photo.jpg" <out folder> 6
+
+then rename card-R-C.png to familyR-stageC.png (row 6 backwards). The
+card names are hard to read in the photo: ask Sam for each name.
