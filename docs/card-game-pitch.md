@@ -53,8 +53,8 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 - Same number: both cards stay in the middle. Both players play another
   card, compared on the SAME stat. Repeat until someone is higher; they
   win every card in the middle.
-- Still to decide: what happens if a player runs out of cards during a
-  draw.
+- Run out of cards during a draw: everyone takes their own cards back.
+- Both modes wanted: against the computer AND multiplayer.
 
 **2026-12-18, winning and evolving:**
 
