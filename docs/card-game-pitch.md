@@ -63,6 +63,8 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 - Tokens belong to the player, to spend on any of their cards.
 - Each player starts by opening a pack: **6 stage-1 cards**. Stage 2 and
   3 come only by evolving.
+- Every player's pack has the **same 6** stage-1 cards (one of each
+  family). "We might make more cards later."
 
 ## The card pictures
 
