@@ -24,3 +24,22 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 - Each card: name, picture, and four numbers: **Strength, Smarts, Life,
   Bite**.
 - Battle the computer, or other players.
+
+**2026-12-18, the cards Sam drew, and how battles work:**
+
+- 18 cards, photographed together: six rows of three. Each row is one
+  Sammy-O **evolving** left to right (stage 1, 2, 3; stages 2 and 3 have
+  the number written on the card). The bottom row lies the other way
+  round: its right card is stage 1, its left card stage 3.
+- Each stat has a coloured dot on the card (blue, yellow, red, orange).
+
+> Battles: you have your cards and you choose one to play each round.
+> Then you choose a category and whoever has the higher number wins. You
+> take turns picking the category. If you win you get the other person's
+> card. Multiplayer: each person has their own device.
+
+- Each round both players pick one of their cards to play.
+- One player picks the stat (Strength, Smarts, Life or Bite); higher
+  number wins. Players take turns picking the stat.
+- The winner takes the loser's card.
+- Multiplayer: everyone on their own iPad or phone, like The Traitors.
