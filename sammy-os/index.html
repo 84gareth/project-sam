@@ -13,14 +13,14 @@
   <!-- STAMP (tools/stamp.py writes this; don't edit by hand) -->
   <script type="importmap">{
   "imports": {
-    "./js/cards.js": "./js/cards.js?v=0.1.0",
-    "./js/fit.js": "./js/fit.js?v=0.1.0",
-    "./js/main.js": "./js/main.js?v=0.1.0",
-    "./js/rules.js": "./js/rules.js?v=0.1.0",
-    "./js/version.js": "./js/version.js?v=0.1.0"
+    "./js/cards.js": "./js/cards.js?v=0.2.0",
+    "./js/fit.js": "./js/fit.js?v=0.2.0",
+    "./js/main.js": "./js/main.js?v=0.2.0",
+    "./js/rules.js": "./js/rules.js?v=0.2.0",
+    "./js/version.js": "./js/version.js?v=0.2.0"
   }
 }</script>
-  <link rel="stylesheet" href="css/style.css?v=0.1.0">
+  <link rel="stylesheet" href="css/style.css?v=0.2.0">
   <!-- /STAMP -->
 </head>
 <body>
@@ -41,7 +41,9 @@
     <!-- Open your pack: 6 stage-1 cards. -->
     <section id="screen-pack" class="screen" hidden>
       <h2 id="pack-title">Open your pack!</h2>
-      <button id="pack" class="pack" aria-label="Open your pack"><span>Sammy-O's</span><small>6 cards</small></button>
+      <!-- Sam's own drawing of the pack (2026-12-18). -->
+      <button id="pack" class="pack" aria-label="Open your pack"><img src="assets/pack.png" alt=""></button>
+      <p id="pack-hint" class="hint">Tap to open!</p>
       <div id="pack-cards" class="pack-cards" hidden></div>
       <button id="to-battle" class="big" hidden>Battle!</button>
     </section>
@@ -107,6 +109,6 @@
     <p>Turn your phone sideways to play!</p>
   </div>
 
-  <script type="module" src="js/main.js?v=0.1.0"></script>
+  <script type="module" src="js/main.js?v=0.2.0"></script>
 </body>
 </html>

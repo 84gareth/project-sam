@@ -109,13 +109,12 @@ button { font-family: var(--font); }
 
 /* The pack. */
 .pack {
-  width: min(30cqw, 34cqh); aspect-ratio: 0.68; border-radius: 20px; border: 5px solid var(--deep);
-  background: linear-gradient(160deg, var(--meat), #d4541f); box-shadow: 0 8px 0 var(--deep);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
-  color: #fff; animation: wiggle 1.6s ease-in-out infinite;
+  height: 58cqh; padding: 0; border: none; background: none;
+  animation: wiggle 1.6s ease-in-out infinite;
 }
-.pack span { white-space: nowrap; font-family: var(--title); font-size: min(5cqw, 6cqh); text-shadow: 0 3px 0 var(--deep); }
-.pack small { font-size: 20px; font-weight: 700; }
+.pack img { height: 100%; filter: drop-shadow(0 8px 0 var(--deep)); }
+.pack:active { transform: scale(0.95); }
+.hint { margin: 0; font-size: 24px; font-weight: 700; color: var(--accent); }
 @keyframes wiggle { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
 .pack-cards { display: flex; flex-wrap: wrap; gap: 1.6cqw; justify-content: center; max-width: 96cqw; }
 .pack-cards .card { width: min(14cqw, 22cqh); }

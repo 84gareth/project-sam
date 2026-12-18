@@ -107,3 +107,9 @@ yellow, red and orange dots on the cards, top to bottom).
 | 6 | Srookd 50/0/25/0 | Ronw 100/10/30/10 | Bllato 150/20/50/20 |
 
 File names: familyN-stageS.png in sammy-os/assets/cards.
+
+## The pack (2026-12-18)
+
+Sam drew the pack you open at the start: blue, with zigzag ends and "Sam"
+in gold. `sammy-os/assets/pack.png`, cut from `pack-photo.jpg` by
+`tools/image-fix/pack.gd`.

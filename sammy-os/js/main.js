@@ -56,6 +56,7 @@ function startGame() {
   game = newGame(["You", "Computer"]);
   phase = "pack";
   $("pack").hidden = false;
+  $("pack-hint").hidden = false;
   $("pack-title").textContent = "Open your pack!";
   $("pack-cards").hidden = true;
   $("to-battle").hidden = true;
@@ -64,6 +65,7 @@ function startGame() {
 
 $("pack").addEventListener("click", () => {
   $("pack").hidden = true;
+  $("pack-hint").hidden = true;
   $("pack-title").textContent = "Your Sammy-O's!";
   const box = $("pack-cards");
   box.replaceChildren(...game.players[YOU].hand.map((c, i) => {

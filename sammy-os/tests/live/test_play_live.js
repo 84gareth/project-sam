@@ -118,3 +118,16 @@ test("fits a phone held sideways: cards, numbers and buttons on screen", async (
   if (!doc.getElementById("stats").hidden) for (const s of doc.querySelectorAll(".stat")) inside(s, "a number button");
   inside(doc.getElementById("leave"), "the house button");
 });
+
+test("the pack is Sam's drawing", async () => {
+  const page = await openPage(START, 1024, 768);
+  const doc = page.document;
+  await until(() => doc.getElementById("version").textContent === `v${VERSION}`, "the game started", 15000);
+  doc.getElementById("play-computer").click();
+  const img = doc.querySelector("#pack img");
+  await img.decode();
+  assert.ok(img.src.endsWith("assets/pack.png"));
+  assert.gt(img.naturalHeight, 300);
+  const r = img.getBoundingClientRect();
+  assert.gt(r.height, 300, "big on the iPad");
+});
