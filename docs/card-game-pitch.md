@@ -55,8 +55,14 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 - Each battle won earns **3 Meat tokens**.
 - Evolving costs **10 tokens** (stage 1 to 2) and **20 tokens** (stage 2
   to 3).
-- Still to ask: are tokens the player's or the card's, and what happens
-  to the other two cards of a family when one evolves.
+
+> You keep the tokens and spend them how you want.
+> At the start of a game you open a pack of cards and inside are 6 level
+> 1s, you have to earn the meat tokens to evolve them.
+
+- Tokens belong to the player, to spend on any of their cards.
+- Each player starts by opening a pack: **6 stage-1 cards**. Stage 2 and
+  3 come only by evolving.
 
 ## The card pictures
 
