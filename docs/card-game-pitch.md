@@ -43,3 +43,17 @@ were put aside. Nothing is built yet: interview, then a spec, then code
   number wins. Players take turns picking the stat.
 - The winner takes the loser's card.
 - Multiplayer: everyone on their own iPad or phone, like The Traitors.
+
+**2026-12-18, winning and evolving:**
+
+> Win when one person has all the cards.
+> If you win a battle you get "Meat tokens". You need 10 of them to evolve
+> from 1st stage to 2nd stage and 20 tokens from 2nd stage to 3rd stage.
+> You get 3 meat tokens for a win.
+
+- The game ends when one player has every card.
+- Each battle won earns **3 Meat tokens**.
+- Evolving costs **10 tokens** (stage 1 to 2) and **20 tokens** (stage 2
+  to 3).
+- Still to ask: are tokens the player's or the card's, and what happens
+  to the other two cards of a family when one evolves.
