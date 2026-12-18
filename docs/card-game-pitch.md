@@ -14,4 +14,13 @@ were put aside. Nothing is built yet: interview, then a spec, then code
 
 ## Interview answers
 
-(To be filled in as Sam answers.)
+**2026-12-18, the cards and who you battle:**
+
+> The creatures are called "Sammy-O's". Each card contains its name,
+> picture, and 4 stats with a number: Strength, Smarts, Life, Bite.
+> You can battle against both other players and the computer.
+
+- Creatures: **Sammy-O's**.
+- Each card: name, picture, and four numbers: **Strength, Smarts, Life,
+  Bite**.
+- Battle the computer, or other players.
