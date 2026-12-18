@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Run every test in a hidden (headless) Chrome.
-#   ./run_tests.sh [--only=<name>] [--game=traitors|home]
+#   ./run_tests.sh [--only=<name>] [--game=traitors|sammy-os|home]
 # Each game has its own tests, plus the home page that picks between them:
 #   traitors/tests   The Traitors              (unit and live lanes)
+#   sammy-os/tests   Sammy-O's                 (unit and live lanes)
 #   tests            the home page
 # Pages are served over http (like GitHub Pages), because browsers block
 # JavaScript modules opened straight from a file.
@@ -22,7 +23,7 @@ fi
 # --game runs one game's tests. Use them while iterating; run the FULL
 # suite before the final push.
 ONLY=""
-GAMES="traitors home"
+GAMES="traitors sammy-os home"
 for arg in "$@"; do
   case "$arg" in
     --only=*) ONLY="${arg#--only=}" ;;
@@ -63,8 +64,9 @@ TOTAL=0; FAILED=0; BROKEN=""
 for game in $GAMES; do
   case "$game" in
     traitors) PAGE="traitors/tests/index.html" ;;
+    sammy-os) PAGE="sammy-os/tests/index.html" ;;
     home) PAGE="tests/index.html" ;;
-    *) echo "unknown game: $game (try traitors or home)"; exit 2 ;;
+    *) echo "unknown game: $game (try traitors, sammy-os or home)"; exit 2 ;;
   esac
   [ -f "$PAGE" ] || continue
   echo "── $game ──"

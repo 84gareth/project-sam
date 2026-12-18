@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <!-- Sammy-O's: Sam's card battle game with his own drawn cards
+       (docs/card-game-spec.md). -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sammy-O's">
+  <title>Sammy-O's</title>
+  <!-- STAMP (tools/stamp.py writes this; don't edit by hand) -->
+  <script type="importmap">{
+  "imports": {
+    "./js/cards.js": "./js/cards.js?v=0.1.0",
+    "./js/fit.js": "./js/fit.js?v=0.1.0",
+    "./js/main.js": "./js/main.js?v=0.1.0",
+    "./js/rules.js": "./js/rules.js?v=0.1.0",
+    "./js/version.js": "./js/version.js?v=0.1.0"
+  }
+}</script>
+  <link rel="stylesheet" href="css/style.css?v=0.1.0">
+  <!-- /STAMP -->
+</head>
+<body>
+  <div id="app">
+    <!-- The first screen. -->
+    <section id="screen-start" class="screen">
+      <a id="home" class="home" href="../" aria-label="Back to Sam's games"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 L32 9 L56 30" fill="none" stroke="#0d2142" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 27 V55 H49 V27" fill="#f08a3c" stroke="#0d2142" stroke-width="6" stroke-linejoin="round"/><rect x="27" y="37" width="11" height="18" fill="#0d2142"/></svg></a>
+      <div class="fan" aria-hidden="true">
+        <img src="assets/cards/family3-stage2.png" alt="">
+        <img src="assets/cards/family4-stage3.png" alt="">
+        <img src="assets/cards/family2-stage2.png" alt="">
+      </div>
+      <h1>Sammy-O's</h1>
+      <button id="play-computer" class="big">Play the computer</button>
+      <p id="version">v0.0.0</p>
+    </section>
+
+    <!-- Open your pack: 6 stage-1 cards. -->
+    <section id="screen-pack" class="screen" hidden>
+      <h2 id="pack-title">Open your pack!</h2>
+      <button id="pack" class="pack" aria-label="Open your pack"><span>Sammy-O's</span><small>6 cards</small></button>
+      <div id="pack-cards" class="pack-cards" hidden></div>
+      <button id="to-battle" class="big" hidden>Battle!</button>
+    </section>
+
+    <!-- The battle. -->
+    <section id="screen-battle" class="screen battle" hidden>
+      <header class="bar">
+        <button id="leave" class="home small" aria-label="Leave the game"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 L32 9 L56 30" fill="none" stroke="#0d2142" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 27 V55 H49 V27" fill="#f08a3c" stroke="#0d2142" stroke-width="6" stroke-linejoin="round"/><rect x="27" y="37" width="11" height="18" fill="#0d2142"/></svg></button>
+        <div class="who them">Computer: <b id="them-cards">6</b> cards <span class="meat-count"><span class="meat"></span><b id="them-meat">0</b></span></div>
+        <div class="who me">You: <b id="me-cards">6</b> cards <span class="meat-count"><span class="meat"></span><b id="me-meat">0</b></span></div>
+      </header>
+      <div class="table">
+        <div class="slot" id="them-slot"><p class="slot-name">Computer</p><div class="slot-card"></div><p class="value" hidden></p></div>
+        <div class="middle">
+          <p id="message"></p>
+          <div id="pile" class="pile" hidden><div class="card back"></div><p id="pile-count"></p></div>
+          <div id="stats" class="stats" hidden></div>
+          <button id="next" class="big" hidden>Next</button>
+        </div>
+        <div class="slot" id="me-slot"><p class="slot-name">You</p><div class="slot-card"></div><p class="value" hidden></p></div>
+      </div>
+      <div id="hand" class="hand"></div>
+
+      <!-- A card, big: read it, play it or evolve it. -->
+      <div id="zoom" class="overlay" hidden>
+        <div class="zoom-panel">
+          <img id="zoom-picture" alt="">
+          <div class="zoom-side">
+            <h2 id="zoom-name"></h2>
+            <ul id="zoom-stats" class="stat-list"></ul>
+            <button id="zoom-play" class="big">Play this card</button>
+            <button id="zoom-evolve" class="big evolve"></button>
+            <button id="zoom-back" class="big quiet">Back</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="leave-check" class="overlay" hidden>
+        <div class="panel">
+          <h2>Leave this game?</h2>
+          <div class="row">
+            <button id="leave-no" class="big quiet">Keep playing</button>
+            <a id="leave-yes" class="big button" href="../">Leave</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The end. -->
+    <section id="screen-end" class="screen" hidden>
+      <h2 id="end-title"></h2>
+      <div id="end-cards" class="pack-cards"></div>
+      <div class="row">
+        <button id="again" class="big">Play again</button>
+        <a class="big button quiet" href="../">Home</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Phones held upright: please turn sideways. -->
+  <div id="turn" class="turn" hidden>
+    <div class="turn-phone"></div>
+    <p>Turn your phone sideways to play!</p>
+  </div>
+
+  <script type="module" src="js/main.js?v=0.1.0"></script>
+</body>
+</html>

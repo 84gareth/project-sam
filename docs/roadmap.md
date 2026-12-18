@@ -127,3 +127,22 @@ in two tabs through Firebase). Then: the waiting sign and
 "Don't wait" (v0.24.0), rejoining (v0.25.0). Next: Sam and Gareth play it
 for real on several devices.
 
+
+---
+
+# Sammy-O's (Sam's second game, OK'd by Gareth 2026-12-18)
+
+Sam's card battle game with his own 18 drawn cards. Pitch and answers:
+`docs/card-game-pitch.md`; spec: `docs/card-game-spec.md`. Folder
+`sammy-os/`.
+
+## S1: Against the computer
+Open a pack of 6, battle the computer (pick a card, take turns picking the
+number, highest wins the cards and 3 Meat tokens; draws stay in the middle),
+evolve with Meat tokens, win with every card. Built (v0.1.0, 2026-12-18),
+waiting for Sam to play. Test games against a random computer last about
+20 goes (8 to 96).
+
+## S2: Multiplayer
+Each player on their own device, host and join with a code, like The
+Traitors.

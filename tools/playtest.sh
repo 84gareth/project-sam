@@ -6,6 +6,8 @@
 #   tools/playtest.sh             the home page
 #   tools/playtest.sh traitors    The Traitors
 #   tools/playtest.sh missions    The Traitors with the "Test a mission" button
+#   tools/playtest.sh sammy-os    Sammy-O's
+#   tools/playtest.sh sammy-tests Sammy-O's test page
 #   tools/playtest.sh tests       The Traitors' test page, in a visible browser
 #   tools/playtest.sh home-tests  the home page's test page
 #
@@ -20,15 +22,18 @@ case "${1:-}" in
   traitors) PAGE="traitors/" ;;
   missions) PAGE="traitors/?debug" ;;
   tests) PAGE="traitors/tests/" ;;
+  sammy-os) PAGE="sammy-os/" ;;
+  sammy-tests) PAGE="sammy-os/tests/" ;;
   home-tests) PAGE="tests/" ;;
-  -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
-  *) echo "Unknown page '$1'. Try: tools/playtest.sh, or add traitors, missions, tests or home-tests"; exit 2 ;;
+  -h|--help) sed -n '2,14p' "$0"; exit 0 ;;
+  *) echo "Unknown page '$1'. Try: tools/playtest.sh, or add traitors, missions, tests, sammy-os, sammy-tests or home-tests"; exit 2 ;;
 esac
 
 VERSION="$(sed -n 's/^export const VERSION = "\(.*\)";/\1/p' traitors/js/version.js)"
+SAMMY="$(sed -n 's/^export const VERSION = "\(.*\)";/\1/p' sammy-os/js/version.js)"
 WIFI_IP="$(ipconfig getifaddr en0 2>/dev/null || ipconfig getifaddr en1 2>/dev/null || true)"
 
-echo "Starting Sam's games (The Traitors v$VERSION)"
+echo "Starting Sam's games (The Traitors v$VERSION, Sammy-O's v$SAMMY)"
 echo "  On this Mac:       http://localhost:$PORT/$PAGE"
 [ -n "$WIFI_IP" ] && echo "  On the iPad:       http://$WIFI_IP:$PORT/$PAGE   (same Wi-Fi)"
 echo "  Published (iPad):  https://84gareth.github.io/project-sam/"

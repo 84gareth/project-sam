@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <!-- Sam's home page: pick a game (Gareth, 2026-11-01, like Charlie's). It
-       replaces The Traitors' old Start screen. Each game is in its own
+       replaced The Traitors' old Start screen. Each game is in its own
        folder with its own tests. -->
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -67,19 +67,22 @@
       background: rgba(36, 18, 56, 0.82);
     }
     #traitors { background: #241238 url("traitors/assets/castle.jpg") center / cover no-repeat; }
-    /* Sam's new game: waiting for its name and picture. */
-    #new-game { background: #5b478f; }
-    #new-game .mark {
-      position: absolute; inset: 0 0 18% 0;
+    /* Sammy-O's: three of Sam's cards fanned out on blue. */
+    #sammy-os { background: radial-gradient(circle at 50% 40%, #1d5596, #123a6b 70%); }
+    #sammy-os .fan {
+      position: absolute; inset: 6% 0 24% 0;
       display: flex; align-items: center; justify-content: center;
-      font-size: max(70px, 26vmin); color: #ffd84d;
     }
+    #sammy-os .fan img { height: 88%; filter: drop-shadow(0 1vmin 0 #0d2142); }
+    #sammy-os .fan img:nth-child(1) { transform: rotate(-12deg) translate(30%, 6%); }
+    #sammy-os .fan img:nth-child(2) { transform: translateY(-4%); z-index: 1; }
+    #sammy-os .fan img:nth-child(3) { transform: rotate(12deg) translate(-30%, 6%); }
   </style>
 </head>
 <body>
   <div id="games">
     <a class="game" id="traitors" href="traitors/"><span class="name">The Traitors</span></a>
-    <div class="game" id="new-game"><span class="mark" aria-hidden="true">?</span><span class="name">Coming soon!</span></div>
+    <a class="game" id="sammy-os" href="sammy-os/"><span class="fan" aria-hidden="true"><img src="sammy-os/assets/cards/family3-stage2.png" alt=""><img src="sammy-os/assets/cards/family4-stage3.png" alt=""><img src="sammy-os/assets/cards/family2-stage2.png" alt=""></span><span class="name">Sammy-O's</span></a>
   </div>
 </body>
 </html>

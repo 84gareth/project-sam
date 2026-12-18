@@ -2,13 +2,13 @@
 // from the game. It replaces The Traitors' old Start screen.
 import { test, assert, openPage, until } from "./framework.js";
 
-test("two big tiles: The Traitors, and Sam's new game (coming soon)", async () => {
+test("two big tiles: The Traitors and Sammy-O's", async () => {
   const page = await openPage("../index.html", 1024, 768);
   const doc = page.document;
   const links = [...doc.querySelectorAll("a.game")];
-  assert.eq(links.map((a) => a.getAttribute("href")), ["traitors/"], "only The Traitors opens for now");
+  assert.eq(links.map((a) => a.getAttribute("href")), ["traitors/", "sammy-os/"]);
   assert.ok(doc.querySelector("#traitors .name").textContent.includes("The Traitors"));
-  assert.ok(doc.querySelector("#new-game .name").textContent.includes("Coming soon"));
+  assert.eq(doc.querySelector("#sammy-os .name").textContent, "Sammy-O's");
   for (const t of doc.querySelectorAll(".game")) {
     const r = t.getBoundingClientRect();
     assert.gt(r.width, 300, `${t.id} is big`);
@@ -46,8 +46,19 @@ test("The Traitors opens with a house button back to this page", async () => {
   assert.ok(r.width >= 60 && r.top >= 0 && r.left >= 0, "big enough and on screen");
 });
 
-test("the tile's picture is there", async () => {
+test("the tiles' pictures are there", async () => {
   const page = await openPage("../index.html", 1024, 768);
   const castle = await fetch(new URL("traitors/assets/castle.jpg", page.location.href));
   assert.ok(castle.ok, "the castle picture");
+  for (const img of page.document.querySelectorAll("#sammy-os img")) {
+    await img.decode();
+    assert.gt(img.naturalWidth, 100, "one of Sam's cards");
+  }
+});
+
+test("Sammy-O's opens with a house button back to this page", async () => {
+  const home = new URL("../", location.href).href;
+  const game = await openPage("../sammy-os/index.html", 1024, 768);
+  await until(() => game.document.getElementById("version").textContent !== "v0.0.0", "Sammy-O's started", 15000);
+  assert.eq(game.document.getElementById("home").href, home);
 });
